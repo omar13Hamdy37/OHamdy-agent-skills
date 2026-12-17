@@ -1,0 +1,4 @@
+interface:
+  display_name: "Soft UI Motion"
+  short_description: "Add smooth, accessible transitions and feedback"
+  default_prompt: "Use $soft-ui-motion to polish the tabs and reading pane while preserving the existing visual style."

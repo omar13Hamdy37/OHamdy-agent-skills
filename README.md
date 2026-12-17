@@ -54,12 +54,30 @@ may be used where supported.
 | Plugin | Purpose | Status |
 | --- | --- | --- |
 | [cufe-study-guide](plugins/cufe-study-guide/) | Turn university lectures into intuition-first learning guides with examples, practice, revision quizzes, and DOCX/PDF output. | `1.0.0` — validated on one real CUFE lecture plus public mechanical and behavior tests. |
+| [Soft UI Motion](plugins/soft-ui-motion/skills/soft-ui-motion/SKILL.md#choose-a-pattern) | Eight motion patterns with timing, easing, and reduced-motion guidance. | `1.0.0` |
 
 `cufe-study-guide` teaches through clear mental models, practical examples, relevant
 prior-lecture connections, and natural study breaks while preserving important
 course material. A shared semantic model now drives DOCX and direct PDF rendering.
 Validation covers one real introduction lecture; additional courses can be added
 as private regressions. See the [validation record](docs/validation-phase4.md).
+
+## Soft UI Motion
+
+After adding the marketplace in [Quick Install](#quick-install), install the plugin.
+
+```bash
+codex plugin add soft-ui-motion@ohamdy-agent-skills
+```
+
+Start a new session and try this prompt.
+
+```text
+Use $soft-ui-motion on the inbox. Slide the underline between tabs, fade
+the messages into place, and give the send button subtle press feedback.
+```
+
+See the [eight motion patterns and timings](plugins/soft-ui-motion/skills/soft-ui-motion/SKILL.md#choose-a-pattern).
 
 ## Repository structure
 

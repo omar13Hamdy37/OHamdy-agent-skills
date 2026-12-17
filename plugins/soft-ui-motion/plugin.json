@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "soft-ui-motion",
+  "version": "1.0.0",
+  "description": "Polish UI transitions and microinteractions with eight reusable patterns, timing guidance, and reduced-motion alternatives.",
+  "author": {
+    "name": "omar13Hamdy37",
+    "url": "https://github.com/omar13Hamdy37"
+  },
+  "repository": "https://github.com/omar13Hamdy37/OHamdy-agent-skills",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Soft UI Motion",
+        "shortDescription": "Smooth transitions and accessible microinteractions",
+        "longDescription": "Choose and implement motion for tabs, panels, icons, buttons, and expressive reveals while keeping the existing visual style. Includes timing, easing, keyboard, touch, and reduced-motion guidance.",
+        "developerName": "omar13Hamdy37",
+        "category": "Design"
+      }
+    }
+  }
+}

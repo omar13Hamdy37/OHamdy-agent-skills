@@ -15,6 +15,18 @@
         "authentication": "ON_USE"
       },
       "category": "Education"
+    },
+    {
+      "name": "soft-ui-motion",
+      "source": {
+        "source": "local",
+        "path": "./plugins/soft-ui-motion"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Design"
     }
   ]
 }
